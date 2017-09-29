@@ -17,7 +17,7 @@
 </tr>
 
 <tr>
-<td> [[What is EarnShark ?]] </td>
+<td> [[What is EarnShark ?]]</td>
 <td>[[Getting Started]]</td>
 <td>[[How it Works ?]]</td>
 </tr>
