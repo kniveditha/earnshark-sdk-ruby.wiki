@@ -72,7 +72,7 @@ puts payment_url
 ### **6. Get Account Payments**
 You can get all the payment transactions associated with the account, by using this method. 
 ```ruby
-acc_payments = get_account_payments(account_id)
+acc_payments = earnshark.get_account_payments(account_id)
 puts acc_payments
 ```
 
