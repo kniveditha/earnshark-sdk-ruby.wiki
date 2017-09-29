@@ -41,7 +41,7 @@ puts all_licenses
 
 ### **4. Add New Subscription**
 You can add a new subscription to a product (creates a new user), using this method.
-Define your body;
+<br>Define your body;
 ```ruby
 body = {`
             `:account => {`
