@@ -72,7 +72,8 @@ puts payment_url
 ### **6. Get Account Payments**
 You can get all the payment transactions associated with the account, by using this method. 
 ```ruby
-get_account_payments(account_id)
+acc_payments = get_account_payments(account_id)
+puts acc_payments
 ```
 
 ### **7. Renew Subscription**
@@ -82,6 +83,7 @@ subscription_id = subscription_to_be_renewed #integer
 new_license_id = license_id #integer
 
 renew_subs= earnshark.renew_subscription( subscription_id, new_license_id )
+puts renew_subs
 ```
 
 _The subscription ID can be retrieved by calling the getAccountInformation method._
