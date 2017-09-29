@@ -2,8 +2,8 @@
 
 2. In your GemFile include, `gem 'earnshark_sdk', '~> 0.2.1'`
 
-3. To install our Earnshark's [RubyGem](https://rubygems.org/gems/earnshark_sdk) yourself, type the below code in your command prompt. <br>`gem install earnshark_sdk`
-<br> Or you could type `bundle install` for the bundler to install all required gems in the exact version for you.
+3. To install our Earnshark's [RubyGem](https://rubygems.org/gems/earnshark_sdk) yourself, type the below code in your command prompt <br>`gem install earnshark_sdk`
+<br> OR <br> you could type `bundle install` for the bundler to install all required gems in the exact version for you.
 
 4. To initialize the object, you will be needing the product_ID and key. To obtain that go to the EarnShark Dashboard.
 <br><br>&emsp;&emsp;&emsp;&emsp;&emsp;_**i.**_ Go to ‘API Integration’
