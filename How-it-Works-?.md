@@ -1,5 +1,5 @@
-+ _On how to find your Key and product_id, check 'Getting Started' chapter._
-+ _Initialize the object before trying to call the SDK endpoints, check 'Getting Started' chapter on how to initialize.
++ On how to find your Key and product_id, check 'Getting Started' chapter.
++ Initialize the object before trying to call the SDK endpoints, check 'Getting Started' chapter on how to initialize.
 
 ***
 
